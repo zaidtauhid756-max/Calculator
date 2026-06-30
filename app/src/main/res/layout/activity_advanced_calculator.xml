@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/calc_background"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/advanced_calculator"
+        android:textColor="@color/calc_btn_number_text"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:layout_marginTop="40dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Matrix Operations Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/matrix_operations"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:id="@+id/btnMatrixOps"
+                style="@style/CalcButton.Utility"
+                android:layout_width="match_parent"
+                android:text="@string/open_matrix_solver"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Permutations & Combinations -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/permutations_combinations"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+                <EditText
+                    android:id="@+id/etN"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="@string/hint_n"
+                    android:textColorHint="#888"
+                    android:textColor="@color/white"
+                    android:inputType="number"
+                    android:backgroundTint="@color/calc_btn_number_text"/>
+                <EditText
+                    android:id="@+id/etR"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="@string/hint_r"
+                    android:textColorHint="#888"
+                    android:textColor="@color/white"
+                    android:inputType="number"
+                    android:backgroundTint="@color/calc_btn_number_text"/>
+            </LinearLayout>
+
+            <RadioGroup
+                android:id="@+id/rgPandC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="8dp">
+                <RadioButton
+                    android:id="@+id/rbnPr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/npr"
+                    android:textColor="@color/white"
+                    android:checked="true"/>
+                <RadioButton
+                    android:id="@+id/rbnCr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ncr"
+                    android:textColor="@color/white"
+                    android:layout_marginStart="16dp"/>
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/btnCalculatePandC"
+                style="@style/CalcButton.Utility"
+                android:layout_width="match_parent"
+                android:text="@string/calculate"/>
+
+            <TextView
+                android:id="@+id/tvPandCResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/calc_btn_number_text"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:layout_marginTop="8dp"/>
+
+            <View android:layout_width="match_parent" android:layout_height="24dp"/>
+
+            <!-- Statistics -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/statistics"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:id="@+id/btnStats"
+                style="@style/CalcButton.Utility"
+                android:layout_width="match_parent"
+                android:text="@string/statistical_computations"
+                android:layout_marginBottom="24dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnBack"
+        style="@style/CalcButton.Operator"
+        android:layout_width="match_parent"
+        android:text="@string/back_to_main"
+        android:layout_marginBottom="0dp"/>
+
+</LinearLayout>

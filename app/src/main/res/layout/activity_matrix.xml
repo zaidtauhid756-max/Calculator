@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/calc_background"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/matrix_solver"
+        android:textColor="@color/calc_btn_number_text"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="40dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgMatrixSize"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+        <RadioButton android:id="@+id/rb2x2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/matrix_2x2" android:textColor="@color/white" android:checked="true"/>
+        <RadioButton android:id="@+id/rb3x3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/matrix_3x3" android:textColor="@color/white" android:layout_marginStart="16dp"/>
+        <RadioButton android:id="@+id/rb4x4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/matrix_4x4" android:textColor="@color/white" android:layout_marginStart="16dp"/>
+    </RadioGroup>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <GridLayout
+                android:id="@+id/glMatrixInput"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:columnCount="2"
+                android:rowCount="2"
+                android:layout_marginBottom="24dp">
+                <!-- Matrix cells will be added programmatically -->
+            </GridLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="16dp">
+                <Button android:id="@+id/btnDet" style="@style/CalcButton.Utility" android:text="@string/det" android:layout_width="0dp" android:layout_weight="1"/>
+                <Button android:id="@+id/btnInvMatrix" style="@style/CalcButton.Utility" android:text="@string/inv_matrix" android:layout_width="0dp" android:layout_weight="1"/>
+                <Button android:id="@+id/btnTrans" style="@style/CalcButton.Utility" android:text="@string/trans" android:layout_width="0dp" android:layout_weight="1"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvMatrixResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:padding="8dp"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnMatrixBack"
+        style="@style/CalcButton.Operator"
+        android:layout_width="match_parent"
+        android:text="@string/back" />
+
+</LinearLayout>

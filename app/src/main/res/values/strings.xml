@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="zero">0</string>
+    <string name="one">1</string>
+    <string name="two">2</string>
+    <string name="three">3</string>
+    <string name="four">4</string>
+    <string name="five">5</string>
+    <string name="six">6</string>
+    <string name="seven">7</string>
+    <string name="eight">8</string>
+    <string name="nine">9</string>
+    <string name="dot">.</string>
+    <string name="clear">C</string>
+    <string name="delete">⌫</string>
+    <string name="divide">/</string>
+    <string name="multiply">*</string>
+    <string name="subtract">-</string>
+    <string name="add">+</string>
+    <string name="equals">=</string>
+
+    <!-- Scientific functions -->
+    <string name="sin">sin</string>
+    <string name="cos">cos</string>
+    <string name="tan">tan</string>
+    <string name="sinh">sinh</string>
+    <string name="cosh">cosh</string>
+    <string name="tanh">tanh</string>
+    <string name="log">log</string>
+    <string name="ln">ln</string>
+    <string name="asin">asin</string>
+    <string name="acos">acos</string>
+    <string name="atan">atan</string>
+    <string name="deg">DEG</string>
+    <string name="rad">RAD</string>
+    <string name="inv">INV</string>
+
+    <!-- Advanced Calculator -->
+    <string name="advanced_calculator">Advanced Calculator</string>
+    <string name="matrix_operations">Matrix Operations (2x2 - 4x4)</string>
+    <string name="open_matrix_solver">Open Matrix Solver</string>
+    <string name="permutations_combinations">Permutations &amp; Combinations</string>
+    <string name="hint_n">n</string>
+    <string name="hint_r">r</string>
+    <string name="npr">nPr</string>
+    <string name="ncr">nCr</string>
+    <string name="statistics">Statistics</string>
+    <string name="statistical_computations">Statistical Computations</string>
+    <string name="back_to_main">Back to Main</string>
+    <string name="n_must_be_ge_r">n must be >= r</string>
+    <string name="invalid_input">Invalid Input</string>
+    <string name="npr_result">nPr = %s</string>
+    <string name="ncr_result">nCr = %s</string>
+
+    <!-- Matrix Solver -->
+    <string name="matrix_solver">Matrix Solver</string>
+    <string name="det">DET</string>
+    <string name="inv_matrix">INV</string>
+    <string name="trans">TRANS</string>
+    <string name="determinant_result">Determinant: %s</string>
+    <string name="transpose_result">Transpose:\n%s</string>
+    <string name="inverse_not_exist">Inverse does not exist (Det = 0)</string>
+    <string name="inverse_result">Inverse:\n%s</string>
+    <string name="back">Back</string>
+    <string name="matrix_2x2">2x2</string>
+    <string name="matrix_3x3">3x3</string>
+    <string name="matrix_4x4">4x4</string>
+    <string name="stats_hint_example">e.g. 1, 2, 3, 4</string>
+
+    <!-- Statistics -->
+    <string name="enter_numbers_hint">Enter numbers separated by commas:</string>
+    <string name="calculate">Calculate</string>
+    <string name="stats_result_format">Count (n): %1$d\nSum: %2$.2f\nMean: %3$.4f\nMedian: %4$.2f\nVariance: %5$.4f\nStd Deviation: %6$.4f\nMin: %7$.2f\nMax: %8$.2f</string>
+    <string name="stats_error_input">Please enter some numbers</string>
+    <string name="stats_invalid_format">Invalid input format. Use numbers separated by commas.</string>
+
+
+    <!-- Accessibility Descriptions -->
+    <string name="desc_resize">Resize calculator</string>
+    <string name="desc_mode_toggle">Toggle scientific mode</string>
+    <string name="desc_history">View history</string>
+    <string name="desc_more">More options</string>
+    <string name="desc_converter">Unit converter</string>
+</resources>
